@@ -4,7 +4,7 @@ A first-person horror survival game for Windows and macOS. Free.
 
 **18+.** Violence, gore, strong language and flashing lights.
 
-**Not out yet.** When it is, the downloads will be on this repo's [Releases](../../releases) page, and on [the game's site](https://drycounty.vercel.app).
+**[Get it from the game's site](https://drycounty.vercel.app)**, or from this repo's [latest release](../../releases/latest): `DryCounty-Setup.exe` for Windows, `DryCounty.dmg` for Mac. Each is about 1.4 GB.
 
 This repo is only for downloads. The game's source code isn't here. "Source code" files that GitHub adds to a release hold this page and the licence, not the game.
 
